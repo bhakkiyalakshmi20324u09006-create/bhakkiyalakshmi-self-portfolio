@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#home">YN</a>
+    <nav id="navLinks" class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" aria-label="Toggle theme">🌗</button>
+      <button id="menuToggle" class="menu" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Hi, I’m <span class="accent">Your Name</span></h1>
+        <p class="subtitle">Aspiring Data Analyst • Environmental Enthusiast • Dancer • Fiction Writer</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <img class="hero-img" src="https://images.unsplash.com/photo-1520974735194-6c39a697c36b?q=80&w=900&auto=format&fit=crop" alt="Abstract workspace" />
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I’m a data science student passionate about using data to create
+        positive environmental impact. I love turning messy datasets into clear,
+        actionable insights and telling stories through visuals.
+      </p>
+      <ul class="highlights">
+        <li>📍 Based in Bangalore</li>
+        <li>🎓 B.Sc. Data Science (GPA 8.0)</li>
+        <li>🏆 Award-winning speaker</li>
+        <li>💚 Volunteer for sustainability drives</li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="grid skills">
+        <div class="card">
+          <h3>Data</h3>
+          <p>Python, Pandas, NumPy, SQL, Excel</p>
+        </div>
+        <div class="card">
+          <h3>Visualization</h3>
+          <p>Matplotlib, Plotly, Power BI (basic)</p>
+        </div>
+        <div class="card">
+          <h3>Web</h3>
+          <p>HTML, CSS, JavaScript (basics)</p>
+        </div>
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <p>Public Speaking, Writing, Teamwork</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid projects">
+        <article class="card proj">
+          <h3>Air Quality Dashboard</h3>
+          <p>Explored AQI data of Indian cities to find trends, hotspots, and seasonal patterns.</p>
+          <a class="link" href="#" target="_blank" rel="noopener">View Repo →</a>
+        </article>
+        <article class="card proj">
+          <h3>Waste Segregation Helper</h3>
+          <p>Simple web app guiding users to dispose items in the correct bin.</p>
+          <a class="link" href="#" target="_blank" rel="noopener">Live Demo →</a>
+        </article>
+        <article class="card proj">
+          <h3>Dance Class Scheduler</h3>
+          <p>Lightweight planner built with JS to manage weekly practice sessions.</p>
+          <a class="link" href="#" target="_blank" rel="noopener">Read More →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contactForm" class="form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Say hello…" required></textarea>
+          <small class="error"></small>
+        </div>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name • Built with ❤</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
